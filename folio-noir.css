@@ -1,6 +1,3 @@
-@include-when-export url(https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap);
-@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap");
-
 @font-face {
   font-family: "Merriweather";
   font-style: normal;
@@ -70,15 +67,10 @@
   --folio-code-type: #0f7ddb;
   --folio-code-comment: #b9b9b9;
   --folio-code-operator: #de352e;
-  --folio-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --folio-display: "Oswald", "Folio CJK Display", "FZPanHuBaoZhuangTiS W07 R",
-    "方正潘虎包装体 简 W07 R", "FZPanHuBaoZhuangTiS-W07-R", "方正美黑简体", "FZMeiHei-M07S",
-    "FZMHJW--GB1-0", "Arial Narrow", "Helvetica Neue Condensed", sans-serif;
-  --folio-serif: "Merriweather", "Sarasa UI SC", "更纱黑体 UI SC", "Sarasa-UI-SC-Regular",
-    "Folio CJK Serif", "Songti SC", "STSong", "Iowan Old Style", "Palatino Linotype",
-    "Book Antiqua", Georgia, serif;
-  --folio-mono: "Sarasa Mono SC", "等距更纱黑体 SC", "Sarasa-Mono-SC-Bold", "SF Mono", Menlo,
-    Monaco, Consolas, monospace;
+  --folio-ui: "Adwaita Sans", "Noto Sans CJK KR", sans-serif;
+  --folio-display: "Liberation Sans Narrow", "Folio CJK Display", "Noto Sans CJK KR", sans-serif;
+  --folio-serif: "Merriweather", "Georgia", "Noto Serif CJK KR", serif;
+  --folio-mono: "JetBrains Mono", "Noto Sans Mono CJK KR", monospace;
 }
 
 html {
@@ -117,6 +109,12 @@ content {
   color: var(--folio-text);
 }
 
+@media screen {
+  #write {
+    max-width: 90%;
+  }
+}
+
 @media screen and (max-width: 980px) {
   content {
     padding: 0;
@@ -124,6 +122,7 @@ content {
   }
 
   #write {
+    max-width: 100%;
     min-height: auto;
     padding: 1.6rem 1.3rem 2.25rem;
     border: none;
